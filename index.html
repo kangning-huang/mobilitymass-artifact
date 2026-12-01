@@ -368,15 +368,6 @@ ul { margin:0; padding-left:20px; } li { margin:2px 0; max-width:80ch; }
 <li>At resolution 6, roads have a simple β of 0.867 and a split-sample β of 0.902.</li>
 </ul>
 </div>
-<h3 style="margin:0;font-size:1rem">Updated 1 Dec 2026: the home-first rule</h3>
-<ul class="ste">
-<li>Each rest event and each building cell now gets one of three land groups: home, places, or transport land.</li>
-<li>Home comes first. If any land-use parcel at that point is residential, the group is home.</li>
-<li>All other land is places. This includes parks, open land, farm land, and water. The exception is transport land (stations, airports, harbors, roads, parking).</li>
-<li>The earlier rule (25 Nov) left parks and similar parcels out of the two fits. When parcels overlapped, its result could change with the order of the parcels in the file. The new rule does not use the order.</li>
-<li>All numbers on this tab are from a new run of the same 100 files and a new mass overlay. The roads result does not change.</li>
-</ul>
-<div class="wrap"><table><thead><tr><th>Resolution 6, natural sample</th><th class="num">25 Nov rule</th><th class="num">Home-first rule</th><th class="num">Change</th></tr></thead><tbody><tr><td>Homes: simple β</td><td class="num">0.761</td><td class="num">0.754</td><td class="num">−0.007</td></tr><tr><td>Homes: split-sample β</td><td class="num">0.752</td><td class="num">0.747</td><td class="num">−0.005</td></tr><tr><td>Homes: hexagons / cities</td><td class="num">10,474 / 412</td><td class="num">11,164 / 458</td><td class="num"></td></tr><tr><td>Places: simple β</td><td class="num">0.825</td><td class="num">0.799</td><td class="num">−0.025</td></tr><tr><td>Places: split-sample β</td><td class="num">0.814</td><td class="num">0.793</td><td class="num">−0.022</td></tr><tr><td>Places: hexagons / cities</td><td class="num">9,362 / 352</td><td class="num">10,999 / 443</td><td class="num"></td></tr><tr><td>Roads: simple β</td><td class="num">0.867</td><td class="num">0.867</td><td class="num">+0.000</td></tr><tr><td>Roads: split-sample β</td><td class="num">0.902</td><td class="num">0.902</td><td class="num">+0.000</td></tr><tr><td>Roads: hexagons / cities</td><td class="num">14,631 / 621</td><td class="num">14,631 / 621</td><td class="num"></td></tr><tr><td>Rest hours on home parcels</td><td class="num">47.2%</td><td class="num">49.1%</td><td class="num"></td></tr><tr><td>Rest hours on places parcels</td><td class="num">20.6%</td><td class="num">30.3%</td><td class="num"></td></tr><tr><td>Home building mass, all hexagons (Gt)</td><td class="num">79.36</td><td class="num">79.37</td><td class="num">+0.01%</td></tr><tr><td>Places building mass, all hexagons (Gt)</td><td class="num">51.66</td><td class="num">68.40</td><td class="num">+32.4%</td></tr></tbody></table></div>
 </section>
 
 <section>
