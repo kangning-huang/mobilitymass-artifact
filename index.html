@@ -1457,6 +1457,10 @@ document.querySelectorAll("#cityres button").forEach(b => b.addEventListener("cl
     }));
   }
   window.__phMapInit = init;
+  // showTab("tab-phours") runs earlier, before this function exists.
+  // If this tab is already visible, init now (same as the Homes map).
+  const panel = document.getElementById("tab-phours");
+  if (panel && !panel.hidden) setTimeout(init, 0);
 })();
 </script>
 </body></html>
